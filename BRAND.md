@@ -5,8 +5,8 @@ are allowed to see. Hosted surfaces (site, dashboard, status, docs, email) follo
 it. The self-hosted node admin UI uses the same name and mark, with an
 operational light/dark theme.
 
-Canonical assets live in [`parapetdns/parapet` `assets/brand/`](https://github.com/parapetdns/parapet/tree/main/assets/brand)
-and are mirrored in this repo under `assets/`.
+Brand assets are published in this repo under [`assets/`](assets/). Product
+repos carry copies of the same files.
 
 ## Name
 
@@ -82,7 +82,7 @@ Plain, short, specific. Talk to a person setting up a phone or a router.
 Examples:
 
 - Yes: “DNS servers now pick up your profile changes more reliably.”
-- No: “iad2 snapshot poll retry.”
+- No: “Second-site snapshot poll retry.”
 
 ## Surfaces
 
@@ -103,13 +103,13 @@ server). Do not print internal hostnames or site codes.
 Customers may see:
 
 - Public hostnames: `parapetdns.com`, `app.`, `api.`, `dns.`, `status.`
-- The anycast or service IP published in the docs
+- The DNS server addresses published in the docs
 - Their own profile IDs, device keys, and query logs
 - Protocol, device name, and whether filtering is paused
 
 Customers must not see:
 
-- Site or node codes (`iad1`, `iad2`, and similar)
+- Site or node codes, or anything that tells servers apart
 - Which server answered a query, link, or check
 - Control-plane internals: snapshot, node tokens, `/v1/nodes/…`
 - Hosting, region, cluster, or vendor names
