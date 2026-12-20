@@ -18,5 +18,6 @@ Parapet blocks ads, trackers and malware at the DNS level, on every device, over
 (DoH, DoT and DoQ). Pick your lists, add your own rules, and see what got blocked.
 
 - **[blocklists](https://github.com/parapetdns/blocklists)**: the open list catalog and **Parapet Recommended**, rebuilt daily.
+- **[Brand](https://github.com/parapetdns/.github/blob/main/BRAND.md)**: name, mark, colour and customer-copy rules.
 
 Questions or a site that broke? Email [support@parapetdns.com](mailto:support@parapetdns.com).
