@@ -59,7 +59,7 @@ in the same blue family.
 
 - UI and site: Inter, then `system-ui`, `-apple-system`, `Segoe UI`, Roboto.
 - Code, DNS names, keys: `ui-monospace`, SFMono-Regular, Menlo, Consolas.
-- Hosted body: 16–17px site, 13px dashboard. Dashboard inputs are 16px on phones so the browser does not zoom.
+- Hosted body: 16–17px site, 13px dashboard. Dashboard inputs are 16px on iPhone and iPad only, where a smaller size makes the browser zoom.
 - Headings: tight tracking, weight 600. On the site a second phrase may be muted.
 - Section labels are small, muted, and in sentence case. No all-caps.
 
@@ -79,7 +79,7 @@ Clean and quiet. Content first, one accent, nothing decorative.
 ### Dashboard
 
 - Desktop: a fixed left sidebar holds the profile switcher, the profile's pages, workspace pages, help, and account. Each page has one slim header with its name, status, and actions.
-- Phone: the sidebar becomes a drawer, and a bottom bar holds the most used pages. Touch targets are at least 40px and pages never scroll sideways.
+- Phone: the sidebar becomes a drawer, and a bottom bar holds the most used pages. Buttons and fields are 32–36px tall on touch screens (28px inside segmented controls), and pages never scroll sideways.
 - `Ctrl K` or `Cmd K` opens the jump menu.
 - Settings are rows: name and help text on the left, control on the right. On/off settings are switches.
 - Save lives in the page header, always in the same place.
