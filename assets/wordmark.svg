@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Parapet">
-  <defs>
-    <linearGradient id="pp-w" x1="10" y1="6" x2="54" y2="59" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#3b5bfd"/>
-    </linearGradient>
-  </defs>
-  <path fill="url(#pp-w)" d="M9 5h11.5v7h6V5h11v7h6V5H55v25c0 14.5-9.6 24.6-23 29.5C18.6 54.6 9 44.5 9 30z"/>
+  <path fill="#3b5bfd" d="M9 5h11.5v7h6V5h11v7h6V5H55v25c0 14.5-9.6 24.6-23 29.5C18.6 54.6 9 44.5 9 30z"/>
   <path fill="#fff" d="M35.5 18 23 36.5h8.2L28 50l13.5-19.5h-8.3z"/>
   <text x="72" y="45" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#0f172a">parapet</text>
 </svg>

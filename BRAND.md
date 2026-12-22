@@ -40,15 +40,14 @@ Hosted surfaces are dark only.
 | Muted | `#9aa3b5` | Secondary |
 | Dim | `#5f687b` | Meta, hostnames |
 | Cyan | `#22d3ee` | Links, small icons |
-| Blue | `#3b5bfd` | Primary buttons, selection, focus, charts |
-| Violet | `#a855f7` | Logo only |
+| Blue | `#3b5bfd` | Logo, primary buttons, selection, focus, charts |
 | OK | `#34d399` | Allowed, operational |
 | Warn | `#fbbf24` | Paused, caution |
 | Bad | `#fb7185` | Blocked, outage |
 | Rewrite | `#c4b5fd` | Local / rewrite results |
 
-The cyan to violet gradient belongs to the logo. Do not use it on text, buttons,
-borders, or backgrounds.
+The logo is a solid blue shield with a white bolt. Do not use gradients on the
+logo, text, buttons, borders, or backgrounds.
 
 The older ink `#0b1220` is retired. New work uses `#07080c`.
 
