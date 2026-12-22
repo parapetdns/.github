@@ -24,7 +24,7 @@ The operator is **McLaughlin Solutions LLC**. Support is `support@parapetdns.com
 The mark is a crenellated shield carrying a bolt: filtering that stays fast.
 
 - Keep clear space of at least one battlement width.
-- Do not recolour, rotate, outline, or add effects beyond the existing cyan glow on dark surfaces.
+- Do not recolour, rotate, outline, or add glow or other effects.
 - Use `mark.svg` on product UI, `wordmark.svg` / `wordmark-dark.svg` on light / dark backgrounds, `app-icon.svg` for avatars.
 
 ## Colour
@@ -39,35 +39,50 @@ Hosted surfaces are dark only.
 | Text | `#eef1f7` | Body |
 | Muted | `#9aa3b5` | Secondary |
 | Dim | `#5f687b` | Meta, hostnames |
-| Cyan | `#22d3ee` | Gradient start, links, eyebrows |
-| Blue | `#3b5bfd` | Gradient mid, focus |
-| Violet | `#a855f7` | Gradient end |
+| Cyan | `#22d3ee` | Links, small icons |
+| Blue | `#3b5bfd` | Primary buttons, selection, focus, charts |
+| Violet | `#a855f7` | Logo only |
 | OK | `#34d399` | Allowed, operational |
 | Warn | `#fbbf24` | Paused, caution |
 | Bad | `#fb7185` | Blocked, outage |
 | Rewrite | `#c4b5fd` | Local / rewrite results |
 
-Gradient: `linear-gradient(100deg, #22d3ee, #3b5bfd 50%, #a855f7)`.
+The cyan to violet gradient belongs to the logo. Do not use it on text, buttons,
+borders, or backgrounds.
 
 The older ink `#0b1220` is retired. New work uses `#07080c`.
 
 Node admin (self-hosted) keeps light and dark operational palettes. Accent stays
-in the same blue family. It does not use the marketing aurora.
+in the same blue family.
 
 ## Type
 
 - UI and site: Inter, then `system-ui`, `-apple-system`, `Segoe UI`, Roboto.
 - Code, DNS names, keys: `ui-monospace`, SFMono-Regular, Menlo, Consolas.
-- Hosted body: 16–17px site, 14px dashboard.
-- Headings: tight tracking, heavy weight. Gradient on one phrase, never on a whole paragraph.
+- Hosted body: 16–17px site, 13px dashboard. Dashboard inputs are 16px on phones so the browser does not zoom.
+- Headings: tight tracking, weight 600. On the site a second phrase may be muted.
+- Section labels are small, muted, and in sentence case. No all-caps.
 
 ## Layout and motion
 
-- Dark page, faint grid, three aurora blobs. Motion stops under `prefers-reduced-motion`.
-- Cards: 16px radius on the site and status page; 10–16px on the dashboard.
-- Pills and primary buttons use the gradient or a solid blue fill with white text.
+Clean and quiet. Content first, one accent, nothing decorative.
+
+- Flat dark page. No aurora, grid, glow, or gradient fills.
+- Hairline borders separate things, not shadows. Shadows are for menus and dialogs only.
+- Radius: 6px for controls, 8px for cards.
+- One solid blue primary button per view. Everything else is neutral. Red is only for destructive actions.
+- Row actions stay quiet until the row is hovered or focused, and are always visible on touch.
+- Motion is short and functional, never hides content, and stops under `prefers-reduced-motion`.
 - Focus: 2px cyan or blue outline, never removed.
-- No emoji in product UI. Icons are 24px stroke SVGs.
+- No emoji in product UI. Icons are stroke SVGs on a 24px grid.
+
+### Dashboard
+
+- Desktop: a fixed left sidebar holds the profile switcher, the profile's pages, workspace pages, help, and account. Each page has one slim header with its name, status, and actions.
+- Phone: the sidebar becomes a drawer, and a bottom bar holds the most used pages. Touch targets are at least 40px and pages never scroll sideways.
+- `Ctrl K` or `Cmd K` opens the jump menu.
+- Settings are rows: name and help text on the left, control on the right. On/off settings are switches.
+- Save lives in the page header, always in the same place.
 
 ## Voice
 
@@ -88,9 +103,9 @@ Examples:
 
 | Surface | Theme | Wordmark |
 |---|---|---|
-| parapetdns.com | Dark neon | lowercase lockup |
-| app.parapetdns.com | Dark neon | lowercase lockup |
-| status.parapetdns.com | Dark neon | lowercase lockup |
+| parapetdns.com | Dark, flat | lowercase lockup |
+| app.parapetdns.com | Dark, flat | lowercase lockup |
+| status.parapetdns.com | Dark, flat | lowercase lockup |
 | Account email | Plain text, branded | “Parapet” |
 | Node admin UI | Light / dark operational | “Parapet” |
 | blocklists README | GitHub light/dark | wordmark images |
