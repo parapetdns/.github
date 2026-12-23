@@ -26,6 +26,7 @@ The mark is a crenellated shield carrying a bolt: filtering that stays fast.
 - Keep clear space of at least one battlement width.
 - Do not recolour, rotate, outline, or add glow or other effects.
 - Use `mark.svg` on product UI, `wordmark.svg` / `wordmark-dark.svg` on light / dark backgrounds, `app-icon.svg` for avatars.
+- Every web surface sets a browser tab icon: `favicon.svg`, the bare shield with no tile.
 
 ## Colour
 
@@ -105,7 +106,7 @@ Examples:
 | parapetdns.com | Dark, flat | lowercase lockup |
 | app.parapetdns.com | Dark, flat | lowercase lockup |
 | status.parapetdns.com | Dark, flat | lowercase lockup |
-| Account email | Plain text, branded | “Parapet” |
+| Account email | HTML with a plain text copy: dark card, logo, solid blue top strip and button | “Parapet” |
 | Node admin UI | Light / dark operational | “Parapet” |
 | blocklists README | GitHub light/dark | wordmark images |
 
